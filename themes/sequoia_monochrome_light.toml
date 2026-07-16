@@ -1,0 +1,182 @@
+# ==============================================================================
+# SEQUOIA MONOCHROME LIGHT - Helix Editor
+# Uma tradução sofisticada e minimalista para amantes de escalas de cinza 🪵🌫️
+# ==============================================================================
+
+# --- CORES DA INTERFACE (UI) ---
+"ui.background" = { bg = "bg" }
+"ui.background.separator" = { fg = "bg_border" }
+"ui.text" = "fg"
+"ui.text.focus" = { fg = "black", modifiers = ["bold"] }
+"ui.text.inactive" = "fg_inactive"
+
+# Cursores
+"ui.cursor" = { fg = "bg", bg = "steel" }
+"ui.cursor.primary" = { fg = "bg", bg = "steel" }
+"ui.cursor.insert" = { fg = "bg", bg = "slate" }
+"ui.cursor.select" = { fg = "bg", bg = "charcoal" }
+"ui.cursor.match" = { fg = "black", bg = "selection_active" }
+
+"ui.gutter" = { bg = "bg" }
+"ui.gutter.selected" = { bg = "bg" }
+
+"ui.linenr" = "fg_inactive"
+"ui.linenr.selected" = "fg"
+
+# --- STATUSLINE & BUFFERLINE ---
+"ui.statusline" = { fg = "fg_inactive", bg = "bg" }
+"ui.statusline.inactive" = { fg = "comment_fg", bg = "bg" }
+"ui.statusline.normal" = { fg = "bg", bg = "charcoal", modifiers = ["bold"] }
+"ui.statusline.insert" = { fg = "bg", bg = "slate", modifiers = ["bold"] }
+"ui.statusline.select" = { fg = "bg", bg = "steel", modifiers = ["bold"] }
+"ui.statusline.separator" = { fg = "bg" }
+
+"ui.bufferline" = { fg = "fg_inactive", bg = "bg" }
+"ui.bufferline.active" = { fg = "fg", bg = "bg_panel", modifiers = ["bold"] }
+
+# --- POPUPS, MENUS E AUTOCOMPLETE ---
+"ui.popup" = { fg = "fg", bg = "bg_panel" }
+"ui.popup.info" = { fg = "slate", bg = "bg_panel" }
+"ui.window" = { fg = "bg_panel_border" }
+"ui.help" = { fg = "fg", bg = "bg_panel" }
+
+"ui.picker.header" = { fg = "slate", modifiers = ["bold"] }
+"ui.picker.header.column" = { fg = "fg", bg = "bg_panel" }
+"ui.picker.header.column.active" = { fg = "slate", bg = "bg_panel", modifiers = ["bold"] }
+
+# Menu de autocompletar
+"ui.menu" = { fg = "fg", bg = "bg_panel" }
+"ui.menu.selected" = { fg = "black", bg = "menu_selected", modifiers = ["bold"] }
+"ui.menu.scroll" = { fg = "fg_inactive", bg = "bg_panel" }
+
+# Seleção de texto
+"ui.selection" = { bg = "selection" }
+"ui.selection.primary" = { bg = "selection" }
+
+"ui.highlight" = { bg = "selection" }
+"ui.highlight.frameline" = { bg = "selection" }
+
+"ui.cursorline.primary" = { bg = "cursorline" }
+"ui.cursorline.secondary" = { bg = "cursorline" }
+
+# --- GUIAS VIRTUAIS ---
+"ui.virtual.ruler" = { bg = "selection_active" }
+"ui.virtual.whitespace" = { fg = "comment_fg" }
+"ui.virtual.indent-guide" = { fg = "selection" }
+"ui.virtual.inlay-hint" = { fg = "fg_inactive", bg = "bg_border" }
+"ui.virtual.jump-label" = { fg = "slate", modifiers = ["bold"] }
+
+# --- SINTAXE ---
+"keyword" = "charcoal"
+"keyword.control" = "charcoal"
+"keyword.control.conditional" = "charcoal"
+"keyword.control.repeat" = "charcoal"
+"keyword.control.import" = "charcoal"
+"keyword.control.return" = "charcoal"
+"keyword.control.exception" = "charcoal"
+"keyword.operator" = "charcoal"
+"keyword.directive" = "fg"
+"keyword.function" = "charcoal"
+"keyword.storage" = "charcoal"
+"keyword.storage.type" = "charcoal"
+"keyword.storage.modifier" = "charcoal"
+
+"type" = "slate"
+"type.builtin" = "slate"
+"type.enum" = "slate"
+"type.enum.variant" = "steel"
+
+"function" = "fg"
+"function.builtin" = { fg = "ash", modifiers = ["italic"] }
+"function.method" = "slate"
+"function.macro" = "slate"
+
+"variable" = { fg = "steel", modifiers = ["italic"] }
+"variable.builtin" = "fg"
+"variable.parameter" = "ink"
+"variable.other.member" = "fg"
+
+"constant" = "charcoal"
+"constant.builtin" = "charcoal"
+"constant.character" = "steel"
+"constant.character.escape" = "steel"
+"constant.numeric" = "steel"
+
+"string" = "smoke"
+"string.regexp" = "ash"
+"string.special" = "smoke"
+
+"comment" = { fg = "comment_fg", modifiers = ["italic"] }
+"comment.unused" = { fg = "comment_fg", modifiers = ["dim"] }
+
+"punctuation" = "fg_inactive"
+"punctuation.delimiter" = "fg_inactive"
+"punctuation.bracket" = "fg_inactive"
+"punctuation.special" = "comment_fg"
+
+"operator" = "fg"
+"attribute" = { fg = "ink", modifiers = ["italic"] }
+"property" = "slate"
+"tag" = "slate"
+"tag.builtin" = "slate"
+"constructor" = "slate"
+"namespace" = "slate"
+"special" = "slate"
+"label" = "slate"
+
+# --- MARKUP ---
+"markup.heading" = { fg = "slate", modifiers = ["bold"] }
+"markup.heading.marker" = "comment_fg"
+"markup.list" = "slate"
+"markup.bold" = { fg = "black", modifiers = ["bold"] }
+"markup.italic" = { fg = "black", modifiers = ["italic"] }
+"markup.link.url" = { fg = "smoke", modifiers = ["underlined"] }
+"markup.link.text" = "slate"
+"markup.quote" = { fg = "smoke", modifiers = ["italic"] }
+"markup.raw" = "steel"
+
+# --- DIAGNÓSTICOS E ALERTAS ---
+"warning" = "smoke"
+"error" = "ash"
+"info" = "slate"
+"hint" = "fg_inactive"
+
+"diagnostic.hint" = { underline = { color = "fg_inactive", style = "curl" } }
+"diagnostic.info" = { underline = { color = "slate", style = "curl" } }
+"diagnostic.warning" = { underline = { color = "smoke", style = "curl" } }
+"diagnostic.error" = { underline = { color = "ash", style = "curl" } }
+
+# --- GIT & DIFF ---
+"diff.plus" = "slate"
+"diff.minus" = "ash"
+"diff.delta" = "steel"
+
+# ==============================================================================
+# PALETA MONOCHROME LIGHT (ESCALA DE CINZAS SINTONIZADA)
+# ==============================================================================
+[palette]
+# Backgrounds e Estrutura
+bg               = "#EDEEF2"
+bg_border        = "#D4D5DC"
+bg_panel         = "#E2E3E8"
+bg_panel_border  = "#C2C4CD"
+
+# Foreground e Suporte
+fg               = "#282930"
+fg_inactive      = "#42434E"
+comment_fg       = "#9DA2AD"
+black            = "#000000"
+
+# Seleções (Mescladas sobre o fundo claro #EDEEF2)
+selection        = "#D0D1D8"
+cursorline       = "#DBDCDF"
+selection_active = "#BFBFCA"
+menu_selected    = "#C6C7D1"
+
+# O Espectro Monocromático Sequoia
+charcoal         = "#2E3038"
+steel            = "#454752"
+slate            = "#5F6370"
+ink              = "#25262D"
+ash              = "#525666"
+smoke            = "#50535E"

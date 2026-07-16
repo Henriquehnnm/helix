@@ -1,0 +1,182 @@
+# ==============================================================================
+# SEQUOIA RETRO LIGHT - Helix Editor
+# Conversão de alta fidelidade para amantes de esquemas quentes e analógicos 🪵📺
+# ==============================================================================
+
+# --- CORES DA INTERFACE (UI) ---
+"ui.background" = { bg = "bg" }
+"ui.background.separator" = { fg = "bg_border" }
+"ui.text" = "fg"
+"ui.text.focus" = { fg = "black", modifiers = ["bold"] }
+"ui.text.inactive" = "fg_inactive"
+
+# Cursores
+"ui.cursor" = { fg = "bg", bg = "brown" }
+"ui.cursor.primary" = { fg = "bg", bg = "brown" }
+"ui.cursor.insert" = { fg = "bg", bg = "blue" }
+"ui.cursor.select" = { fg = "bg", bg = "green" }
+"ui.cursor.match" = { fg = "black", bg = "selection_active" }
+
+"ui.gutter" = { bg = "bg" }
+"ui.gutter.selected" = { bg = "bg" }
+
+"ui.linenr" = "comment_fg"
+"ui.linenr.selected" = "fg"
+
+# --- STATUSLINE & BUFFERLINE ---
+"ui.statusline" = { fg = "fg_inactive", bg = "bg" }
+"ui.statusline.inactive" = { fg = "comment_fg", bg = "bg" }
+"ui.statusline.normal" = { fg = "bg", bg = "brown", modifiers = ["bold"] }
+"ui.statusline.insert" = { fg = "bg", bg = "blue", modifiers = ["bold"] }
+"ui.statusline.select" = { fg = "bg", bg = "green", modifiers = ["bold"] }
+"ui.statusline.separator" = { fg = "bg" }
+
+"ui.bufferline" = { fg = "fg_inactive", bg = "bg" }
+"ui.bufferline.active" = { fg = "yellow", bg = "bg_panel", modifiers = ["bold"] }
+
+# --- POPUPS, MENUS E AUTOCOMPLETE ---
+"ui.popup" = { fg = "fg", bg = "bg_panel" }
+"ui.popup.info" = { fg = "blue", bg = "bg_panel" }
+"ui.window" = { fg = "bg_panel_border" }
+"ui.help" = { fg = "fg", bg = "bg_panel" }
+
+"ui.picker.header" = { fg = "blue", modifiers = ["bold"] }
+"ui.picker.header.column" = { fg = "fg", bg = "bg_panel" }
+"ui.picker.header.column.active" = { fg = "blue", bg = "bg_panel", modifiers = ["bold"] }
+
+# Menu de autocompletar
+"ui.menu" = { fg = "fg", bg = "bg_panel" }
+"ui.menu.selected" = { fg = "black", bg = "menu_selected", modifiers = ["bold"] }
+"ui.menu.scroll" = { fg = "fg_inactive", bg = "bg_panel" }
+
+# Seleção de texto
+"ui.selection" = { bg = "selection" }
+"ui.selection.primary" = { bg = "selection" }
+
+"ui.highlight" = { bg = "selection" }
+"ui.highlight.frameline" = { bg = "selection" }
+
+"ui.cursorline.primary" = { bg = "cursorline" }
+"ui.cursorline.secondary" = { bg = "cursorline" }
+
+# --- GUIAS VIRTUAIS ---
+"ui.virtual.ruler" = { bg = "selection_active" }
+"ui.virtual.whitespace" = { fg = "comment_fg" }
+"ui.virtual.indent-guide" = { fg = "selection" }
+"ui.virtual.inlay-hint" = { fg = "fg_inactive", bg = "bg_border" }
+"ui.virtual.jump-label" = { fg = "blue", modifiers = ["bold"] }
+
+# --- SINTAXE ---
+"keyword" = "green"
+"keyword.control" = "green"
+"keyword.control.conditional" = "green"
+"keyword.control.repeat" = "green"
+"keyword.control.import" = "green"
+"keyword.control.return" = "green"
+"keyword.control.exception" = "green"
+"keyword.operator" = "green"
+"keyword.directive" = "fg"
+"keyword.function" = "green"
+"keyword.storage" = "green"
+"keyword.storage.type" = "green"
+"keyword.storage.modifier" = "green"
+
+"type" = "blue"
+"type.builtin" = "blue"
+"type.enum" = "blue"
+"type.enum.variant" = "brown"
+
+"function" = "fg"
+"function.builtin" = { fg = "teal", modifiers = ["italic"] }
+"function.method" = "blue"
+"function.macro" = "blue"
+
+"variable" = { fg = "brown", modifiers = ["italic"] }
+"variable.builtin" = "fg"
+"variable.parameter" = "yellow"
+"variable.other.member" = "fg"
+
+"constant" = "green"
+"constant.builtin" = "green"
+"constant.character" = "brown"
+"constant.character.escape" = "brown"
+"constant.numeric" = "brown"
+
+"string" = "terracotta"
+"string.regexp" = "teal"
+"string.special" = "terracotta"
+
+"comment" = { fg = "comment_fg", modifiers = ["italic"] }
+"comment.unused" = { fg = "comment_fg", modifiers = ["dim"] }
+
+"punctuation" = "fg_inactive"
+"punctuation.delimiter" = "fg_inactive"
+"punctuation.bracket" = "fg_inactive"
+"punctuation.special" = "comment_fg"
+
+"operator" = "fg"
+"attribute" = { fg = "yellow", modifiers = ["italic"] }
+"property" = "blue"
+"tag" = "blue"
+"tag.builtin" = "blue"
+"constructor" = "blue"
+"namespace" = "blue"
+"special" = "blue"
+"label" = "blue"
+
+# --- MARKUP ---
+"markup.heading" = { fg = "blue", modifiers = ["bold"] }
+"markup.heading.marker" = "comment_fg"
+"markup.list" = "blue"
+"markup.bold" = { fg = "black", modifiers = ["bold"] }
+"markup.italic" = { fg = "black", modifiers = ["italic"] }
+"markup.link.url" = { fg = "terracotta", modifiers = ["underlined"] }
+"markup.link.text" = "blue"
+"markup.quote" = { fg = "terracotta", modifiers = ["italic"] }
+"markup.raw" = "brown"
+
+# --- DIAGNÓSTICOS E ALERTAS ---
+"warning" = "terracotta"
+"error" = "teal"
+"info" = "blue"
+"hint" = "fg_inactive"
+
+"diagnostic.hint" = { underline = { color = "fg_inactive", style = "curl" } }
+"diagnostic.info" = { underline = { color = "blue", style = "curl" } }
+"diagnostic.warning" = { underline = { color = "terracotta", style = "curl" } }
+"diagnostic.error" = { underline = { color = "teal", style = "curl" } }
+
+# --- GIT & DIFF ---
+"diff.plus" = "blue"
+"diff.minus" = "teal"
+"diff.delta" = "brown"
+
+# ==============================================================================
+# PALETA RETRO LIGHT (SINTONIZADA)
+# ==============================================================================
+[palette]
+# Backgrounds e Estrutura
+bg               = "#EDEEF2"
+bg_border        = "#D4D5DC"
+bg_panel         = "#E2E3E8"
+bg_panel_border  = "#C2C4CD"
+
+# Foreground e Suporte
+fg               = "#282930"
+fg_inactive      = "#42434E"
+comment_fg       = "#565760"
+black            = "#000000"
+
+# Seleções com mesclagem direta do alpha original (#817C9C) sobre o fundo claro
+selection        = "#D0D1D8"
+cursorline       = "#DBDCDF"
+selection_active = "#BFBFCA"
+menu_selected    = "#C6C7D1"
+
+# Espectro de Cores Retro (Analógicas)
+green            = "#4A704E"
+brown            = "#8A6539"
+blue             = "#456A82"
+yellow           = "#C99730"
+teal             = "#5F7982"
+terracotta       = "#BF5238"

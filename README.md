@@ -1,8 +1,8 @@
 ![Sequoia](https://raw.githubusercontent.com/Sequoia-Theme/assets/main/githubHeader.png)
 
-# Sequoia theme port — {APP_NAME}
+# Sequoia for Helix
 
-Port of the [Sequoia](https://github.com/Sequoia-Theme/vs-code) theme for **{APP_NAME}**.
+Port of the [Sequoia](https://github.com/Sequoia-Theme/vs-code) theme for **[Helix Editor](https://helix-editor.com/)**.
 
 See other interfaces at the [official website](https://www.michaelandreuzza.com/vscode/sequoia/).
 
@@ -14,4 +14,6 @@ See other interfaces at the [official website](https://www.michaelandreuzza.com/
 
 ## Created by
 
-By [Micheal Andreuzza](https://michaelandreuzza.com/) at [Lexington Themes](https://lexingtonthemes.com/)
+[Henrique Sardinha](https://github.com/Henriquehnnm)
+
+Sequoia was created and designed by [Micheal Andreuzza](https://michaelandreuzza.com/) at [Lexington Themes](https://lexingtonthemes.com/)

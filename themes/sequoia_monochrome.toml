@@ -1,0 +1,182 @@
+# ==============================================================================
+# SEQUOIA MONOCHROME DARK - Helix Editor
+# Tradução matemática com foco em estética minimalista de baixo estímulo visual 🪵🎞️
+# ==============================================================================
+
+# --- CORES DA INTERFACE (UI) ---
+"ui.background" = { bg = "bg" }
+"ui.background.separator" = { fg = "bg_border" }
+"ui.text" = "fg"
+"ui.text.focus" = { fg = "white", modifiers = ["bold"] }
+"ui.text.inactive" = "fg_inactive"
+
+# Cursores
+"ui.cursor" = { fg = "bg", bg = "orange" }
+"ui.cursor.primary" = { fg = "bg", bg = "orange" }
+"ui.cursor.insert" = { fg = "bg", bg = "indigo" }
+"ui.cursor.select" = { fg = "bg", bg = "metal" }
+"ui.cursor.match" = { fg = "white", bg = "selection_active" }
+
+"ui.gutter" = { bg = "bg" }
+"ui.gutter.selected" = { bg = "bg" }
+
+"ui.linenr" = "comment_fg"
+"ui.linenr.selected" = "fg"
+
+# --- STATUSLINE & BUFFERLINE ---
+"ui.statusline" = { fg = "fg_inactive", bg = "bg" }
+"ui.statusline.inactive" = { fg = "comment_fg", bg = "bg" }
+"ui.statusline.normal" = { fg = "bg", bg = "orange", modifiers = ["bold"] }
+"ui.statusline.insert" = { fg = "bg", bg = "indigo", modifiers = ["bold"] }
+"ui.statusline.select" = { fg = "bg", bg = "metal", modifiers = ["bold"] }
+"ui.statusline.separator" = { fg = "bg" }
+
+"ui.bufferline" = { fg = "fg_inactive", bg = "bg" }
+"ui.bufferline.active" = { fg = "white", bg = "bg_panel", modifiers = ["bold"] }
+
+# --- POPUPS, MENUS E AUTOCOMPLETE ---
+"ui.popup" = { fg = "fg", bg = "bg_panel" }
+"ui.popup.info" = { fg = "indigo", bg = "bg_panel" }
+"ui.window" = { fg = "bg_panel_border" }
+"ui.help" = { fg = "fg", bg = "bg_panel" }
+
+"ui.picker.header" = { fg = "indigo", modifiers = ["bold"] }
+"ui.picker.header.column" = { fg = "fg", bg = "bg_panel" }
+"ui.picker.header.column.active" = { fg = "indigo", bg = "bg_panel", modifiers = ["bold"] }
+
+# Menu de autocompletar
+"ui.menu" = { fg = "fg", bg = "bg_panel" }
+"ui.menu.selected" = { fg = "white", bg = "menu_selected", modifiers = ["bold"] }
+"ui.menu.scroll" = { fg = "fg_inactive", bg = "bg_panel" }
+
+# Seleção de texto
+"ui.selection" = { bg = "selection" }
+"ui.selection.primary" = { bg = "selection" }
+
+"ui.highlight" = { bg = "selection" }
+"ui.highlight.frameline" = { bg = "selection" }
+
+"ui.cursorline.primary" = { bg = "cursorline" }
+"ui.cursorline.secondary" = { bg = "cursorline" }
+
+# --- GUIAS VIRTUAIS ---
+"ui.virtual.ruler" = { bg = "selection_active" }
+"ui.virtual.whitespace" = { fg = "comment_fg" }
+"ui.virtual.indent-guide" = { fg = "selection" }
+"ui.virtual.inlay-hint" = { fg = "fg_inactive", bg = "bg_border" }
+"ui.virtual.jump-label" = { fg = "metal", modifiers = ["bold"] }
+
+# --- SINTAXE ---
+"keyword" = "sky"
+"keyword.control" = "sky"
+"keyword.control.conditional" = "sky"
+"keyword.control.repeat" = "sky"
+"keyword.control.import" = "sky"
+"keyword.control.return" = "sky"
+"keyword.control.exception" = "sky"
+"keyword.operator" = "sky"
+"keyword.directive" = "metal"
+"keyword.function" = "sky"
+"keyword.storage" = "sky"
+"keyword.storage.type" = "sky"
+"keyword.storage.modifier" = "sky"
+
+"type" = "indigo"
+"type.builtin" = "indigo"
+"type.enum" = "indigo"
+"type.enum.variant" = "orange"
+
+"function" = "fg"
+"function.builtin" = { fg = "pink", modifiers = ["italic"] }
+"function.method" = "orange"
+"function.macro" = "indigo"
+
+"variable" = { fg = "orange", modifiers = ["italic"] }
+"variable.builtin" = "fg"
+"variable.parameter" = "metal"
+"variable.other.member" = "fg"
+
+"constant" = "sky"
+"constant.builtin" = "sky"
+"constant.character" = "orange"
+"constant.character.escape" = "orange"
+"constant.numeric" = "orange"
+
+"string" = "stone"
+"string.regexp" = "pink"
+"string.special" = "stone"
+
+"comment" = { fg = "comment_fg", modifiers = ["italic"] }
+"comment.unused" = { fg = "comment_fg", modifiers = ["dim"] }
+
+"punctuation" = "fg_inactive"
+"punctuation.delimiter" = "fg_inactive"
+"punctuation.bracket" = "fg_inactive"
+"punctuation.special" = "comment_fg"
+
+"operator" = "fg"
+"attribute" = { fg = "metal", modifiers = ["italic"] }
+"property" = "indigo"
+"tag" = "indigo"
+"tag.builtin" = "indigo"
+"constructor" = "indigo"
+"namespace" = "indigo"
+"special" = "indigo"
+"label" = "indigo"
+
+# --- MARKUP ---
+"markup.heading" = { fg = "indigo", modifiers = ["bold"] }
+"markup.heading.marker" = "comment_fg"
+"markup.list" = "indigo"
+"markup.bold" = { fg = "white", modifiers = ["bold"] }
+"markup.italic" = { fg = "white", modifiers = ["italic"] }
+"markup.link.url" = { fg = "stone", modifiers = ["underlined"] }
+"markup.link.text" = "indigo"
+"markup.quote" = { fg = "stone", modifiers = ["italic"] }
+"markup.raw" = "orange"
+
+# --- DIAGNÓSTICOS E ALERTAS ---
+"warning" = "stone"
+"error" = "pink"
+"info" = "indigo"
+"hint" = "fg_inactive"
+
+"diagnostic.hint" = { underline = { color = "fg_inactive", style = "curl" } }
+"diagnostic.info" = { underline = { color = "indigo", style = "curl" } }
+"diagnostic.warning" = { underline = { color = "stone", style = "curl" } }
+"diagnostic.error" = { underline = { color = "pink", style = "curl" } }
+
+# --- GIT & DIFF ---
+"diff.plus" = "indigo"
+"diff.minus" = "pink"
+"diff.delta" = "orange"
+
+# ==============================================================================
+# PALETA OFICIAL SEQUOIA MONOCHROME DARK
+# ==============================================================================
+[palette]
+# Backgrounds e Estrutura
+bg               = "#0F1014"
+bg_border        = "#131317"
+bg_panel         = "#1B1D25"
+bg_panel_border  = "#242732"
+
+# Foreground e Suporte
+fg               = "#868690"
+fg_inactive      = "#575861"
+comment_fg       = "#43444D"
+white            = "#FFFFFF"
+
+# Seleções com mesclagem direta do alpha original (#817c9c)
+selection        = "#202028"
+cursorline       = "#18191f"
+selection_active = "#31303c"
+menu_selected    = "#2a2b37"
+
+# Espectro Escuro Monocromático
+sky              = "#626983"
+indigo           = "#7C829D"
+pink             = "#999EB2"
+orange           = "#B6BAC8"
+stone            = "#D3D5DE"
+metal            = "#E2E4ED"

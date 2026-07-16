@@ -1,0 +1,192 @@
+# ==============================================================================
+# SEQUOIA RETRO DARK - Helix Editor
+# Tradução matemática precisa com foco em contraste e tons quentes nostálgicos 🌲📼
+# ==============================================================================
+
+# --- CORES DA INTERFACE (UI) ---
+"ui.background" = { bg = "bg" }
+"ui.background.separator" = { fg = "bg_border" }
+"ui.text" = "fg"
+"ui.text.focus" = { fg = "yellow", modifiers = ["bold"] }
+"ui.text.inactive" = "fg_inactive"
+
+# Cursores
+"ui.cursor" = { fg = "bg", bg = "bronze" }
+"ui.cursor.primary" = { fg = "bg", bg = "bronze" }
+"ui.cursor.insert" = { fg = "bg", bg = "blue" }
+"ui.cursor.select" = { fg = "bg", bg = "yellow" }
+"ui.cursor.match" = { fg = "yellow", bg = "selection_active" }
+
+"ui.gutter" = { bg = "bg" }
+"ui.gutter.selected" = { bg = "bg" }
+
+"ui.linenr" = "comment_fg"
+"ui.linenr.selected" = "fg"
+
+# --- STATUSLINE & BUFFERLINE ---
+"ui.statusline" = { fg = "fg_inactive", bg = "bg" }
+"ui.statusline.inactive" = { fg = "comment_fg", bg = "bg" }
+"ui.statusline.normal" = { fg = "bg", bg = "bronze", modifiers = ["bold"] }
+"ui.statusline.insert" = { fg = "bg", bg = "blue", modifiers = ["bold"] }
+"ui.statusline.select" = { fg = "bg", bg = "yellow", modifiers = ["bold"] }
+"ui.statusline.separator" = { fg = "bg" }
+
+"ui.bufferline" = { fg = "fg_inactive", bg = "bg" }
+"ui.bufferline.active" = { fg = "yellow", bg = "bg_panel", modifiers = ["bold"] }
+
+# --- POPUPS, MENUS E AUTOCOMPLETE (Contraste Elevado) ---
+"ui.popup" = { fg = "fg", bg = "bg_panel" }
+"ui.popup.info" = { fg = "blue", bg = "bg_panel" }
+"ui.window" = { fg = "bg_panel_border" }
+"ui.help" = { fg = "fg", bg = "bg_panel" }
+
+"ui.picker.header" = { fg = "blue", modifiers = ["bold"] }
+"ui.picker.header.column" = { fg = "fg", bg = "bg_panel" }
+"ui.picker.header.column.active" = { fg = "blue", bg = "bg_panel", modifiers = ["bold"] }
+
+# Menu de autocompletar (Contraste calculado sobre o bg_panel elevado)
+"ui.menu" = { fg = "fg", bg = "bg_panel" }
+"ui.menu.selected" = { fg = "yellow", bg = "menu_selected", modifiers = ["bold"] }
+"ui.menu.scroll" = { fg = "fg_inactive", bg = "bg_panel" }
+
+# Seleção de texto (Calculado sobre bg #0F1014)
+"ui.selection" = { bg = "selection" }
+"ui.selection.primary" = { bg = "selection" }
+
+"ui.highlight" = { bg = "selection" }
+"ui.highlight.frameline" = { bg = "selection" }
+
+"ui.cursorline.primary" = { bg = "cursorline" }
+"ui.cursorline.secondary" = { bg = "cursorline" }
+
+# --- GUIAS VIRTUAIS ---
+"ui.virtual.ruler" = { bg = "selection_active" }
+"ui.virtual.whitespace" = { fg = "comment_fg" }
+"ui.virtual.indent-guide" = { fg = "selection" }
+"ui.virtual.inlay-hint" = { fg = "fg_inactive", bg = "bg_border" }
+"ui.virtual.jump-label" = { fg = "yellow", modifiers = ["bold"] }
+
+# --- SINTAXE ---
+"keyword" = "green"
+"keyword.control" = "green"
+"keyword.control.conditional" = "green"
+"keyword.control.repeat" = "green"
+"keyword.control.import" = "green"
+"keyword.control.return" = "green"
+"keyword.control.exception" = "green"
+"keyword.operator" = "green"
+"keyword.directive" = "yellow"
+"keyword.function" = "green"
+"keyword.storage" = "green"
+"keyword.storage.type" = "green"
+"keyword.storage.modifier" = "green"
+
+"type" = "blue"
+"type.builtin" = "blue"
+"type.enum" = "blue"
+"type.enum.variant" = "bronze"
+
+"function" = "fg"
+"function.builtin" = { fg = "cyan", modifiers = ["italic"] }
+"function.method" = "bronze"
+"function.macro" = "blue"
+
+"variable" = { fg = "bronze", modifiers = ["italic"] }
+"variable.builtin" = "fg"
+"variable.parameter" = "yellow"
+"variable.other.member" = "fg"
+
+"constant" = "green"
+"constant.builtin" = "green"
+"constant.character" = "bronze"
+"constant.character.escape" = "bronze"
+"constant.numeric" = "bronze"
+
+"string" = "red_orange"
+"string.regexp" = "cyan"
+"string.special" = "red_orange"
+
+"comment" = { fg = "comment_fg", modifiers = ["italic"] }
+"comment.unused" = { fg = "comment_fg", modifiers = ["dim"] }
+
+"punctuation" = "fg_inactive"
+"punctuation.delimiter" = "fg_inactive"
+"punctuation.bracket" = "fg_inactive"
+"punctuation.special" = "comment_fg"
+
+"operator" = "fg"
+"attribute" = { fg = "yellow", modifiers = ["italic"] }
+"property" = "blue"
+"tag" = "blue"
+"tag.builtin" = "blue"
+"constructor" = "blue"
+"namespace" = "blue"
+"special" = "blue"
+"label" = "blue"
+
+# --- MARKUP ---
+"markup.heading" = { fg = "blue", modifiers = ["bold"] }
+"markup.heading.marker" = "comment_fg"
+"markup.list" = "blue"
+"markup.bold" = { fg = "yellow", modifiers = ["bold"] }
+"markup.italic" = { fg = "yellow", modifiers = ["italic"] }
+"markup.link.url" = { fg = "red_orange", modifiers = ["underlined"] }
+"markup.link.text" = "blue"
+"markup.quote" = { fg = "red_orange", modifiers = ["italic"] }
+"markup.raw" = "bronze"
+
+# --- DIAGNÓSTICOS E ALERTAS ---
+"warning" = "yellow"
+"error" = "cyan"
+"info" = "blue"
+"hint" = "fg_inactive"
+
+"diagnostic.hint" = { underline = { color = "fg_inactive", style = "curl" } }
+"diagnostic.info" = { underline = { color = "blue", style = "curl" } }
+"diagnostic.warning" = { underline = { color = "yellow", style = "curl" } }
+"diagnostic.error" = { underline = { color = "cyan", style = "curl" } }
+
+# --- GIT & DIFF ---
+"diff.plus" = "blue"
+"diff.minus" = "cyan"
+"diff.delta" = "bronze"
+
+# ==============================================================================
+# PALETA OFICIAL SEQUOIA RETRO DARK
+# ==============================================================================
+[palette]
+# Backgrounds e Estrutura
+bg               = "#0F1014"
+bg_border        = "#131317"
+
+# Elevado para destacar popups em ambientes CLI sem sombras físicas
+bg_panel         = "#1B1D25"  
+bg_panel_border  = "#242732"  
+
+# Foreground e Suporte
+fg               = "#868690"
+fg_inactive      = "#575861"
+comment_fg       = "#43444D"
+
+# ==============================================================================
+# SELEÇÕES MATEMATICAMENTE PLANIFICADAS (Sem Alpha)
+# ==============================================================================
+# selection_raw = #817c9c com 15% (26) -> Mesclado com bg (#0F1014) = #202028
+selection        = "#202028"
+
+# cursorline_raw = #817c9c com 8% (14) -> Mesclado com bg (#0F1014) = #18191f
+cursorline       = "#18191f"
+
+# selection_active_raw = #817c9c com 30% (4d) -> Mesclado com bg (#0F1014) = #31303c
+selection_active = "#31303c"
+
+# menu_selected_raw = #817c9c com 15% (26) -> Mesclado com bg_panel (#1B1D25) = #2a2b37
+menu_selected    = "#2a2b37"
+
+# Espectro Retro Dark
+green            = "#648f68"
+blue             = "#5c87a4"
+cyan             = "#829fa7"
+bronze           = "#a27e57"
+red_orange       = "#da674b"
+yellow           = "#e8b246"

@@ -1,0 +1,192 @@
+# ==============================================================================
+# SEQUOIA MOONLIGHT DARK - Helix Editor
+# Tradução matemática precisa com contraste de popups aprimorado 🌲🌙
+# ==============================================================================
+
+# --- CORES DA INTERFACE (UI) ---
+"ui.background" = { bg = "bg" }
+"ui.background.separator" = { fg = "bg_border" }
+"ui.text" = "fg"
+"ui.text.focus" = { fg = "metal", modifiers = ["bold"] }
+"ui.text.inactive" = "fg_inactive"
+
+# Cursores
+"ui.cursor" = { fg = "bg", bg = "indigo" }
+"ui.cursor.primary" = { fg = "bg", bg = "indigo" }
+"ui.cursor.insert" = { fg = "bg", bg = "sky" }
+"ui.cursor.select" = { fg = "bg", bg = "orange" }
+"ui.cursor.match" = { fg = "orange", bg = "selection_active" }
+
+"ui.gutter" = { bg = "bg" }
+"ui.gutter.selected" = { bg = "bg" }
+
+"ui.linenr" = "comment_fg"
+"ui.linenr.selected" = "fg"
+
+# --- STATUSLINE & BUFFERLINE ---
+"ui.statusline" = { fg = "fg_inactive", bg = "bg" }
+"ui.statusline.inactive" = { fg = "comment_fg", bg = "bg" }
+"ui.statusline.normal" = { fg = "bg", bg = "indigo", modifiers = ["bold"] }
+"ui.statusline.insert" = { fg = "bg", bg = "sky", modifiers = ["bold"] }
+"ui.statusline.select" = { fg = "bg", bg = "orange", modifiers = ["bold"] }
+"ui.statusline.separator" = { fg = "bg" }
+
+"ui.bufferline" = { fg = "fg_inactive", bg = "bg" }
+"ui.bufferline.active" = { fg = "orange", bg = "bg_panel", modifiers = ["bold"] }
+
+# --- POPUPS, MENUS E AUTOCOMPLETE (Contraste Corrigido) ---
+"ui.popup" = { fg = "fg", bg = "bg_panel" }
+"ui.popup.info" = { fg = "indigo", bg = "bg_panel" }
+"ui.window" = { fg = "bg_panel_border" }
+"ui.help" = { fg = "fg", bg = "bg_panel" }
+
+"ui.picker.header" = { fg = "indigo", modifiers = ["bold"] }
+"ui.picker.header.column" = { fg = "fg", bg = "bg_panel" }
+"ui.picker.header.column.active" = { fg = "indigo", bg = "bg_panel", modifiers = ["bold"] }
+
+# Menu de autocompletar (Calculado sobre o novo bg_panel mais visível)
+"ui.menu" = { fg = "fg", bg = "bg_panel" }
+"ui.menu.selected" = { fg = "metal", bg = "menu_selected", modifiers = ["bold"] }
+"ui.menu.scroll" = { fg = "fg_inactive", bg = "bg_panel" }
+
+# Seleção de texto (Calculado sobre bg #0F1014)
+"ui.selection" = { bg = "selection" }
+"ui.selection.primary" = { bg = "selection" }
+
+"ui.highlight" = { bg = "selection" }
+"ui.highlight.frameline" = { bg = "selection" }
+
+"ui.cursorline.primary" = { bg = "cursorline" }
+"ui.cursorline.secondary" = { bg = "cursorline" }
+
+# --- GUIAS VIRTUAIS ---
+"ui.virtual.ruler" = { bg = "selection_active" }
+"ui.virtual.whitespace" = { fg = "comment_fg" }
+"ui.virtual.indent-guide" = { fg = "selection" }
+"ui.virtual.inlay-hint" = { fg = "fg_inactive", bg = "bg_border" }
+"ui.virtual.jump-label" = { fg = "orange", modifiers = ["bold"] }
+
+# --- SINTAXE ---
+"keyword" = "sky"
+"keyword.control" = "sky"
+"keyword.control.conditional" = "sky"
+"keyword.control.repeat" = "sky"
+"keyword.control.import" = "sky"
+"keyword.control.return" = "sky"
+"keyword.control.exception" = "sky"
+"keyword.operator" = "sky"
+"keyword.directive" = "metal"
+"keyword.function" = "sky"
+"keyword.storage" = "sky"
+"keyword.storage.type" = "sky"
+"keyword.storage.modifier" = "sky"
+
+"type" = "indigo"
+"type.builtin" = "indigo"
+"type.enum" = "indigo"
+"type.enum.variant" = "orange"
+
+"function" = "fg"
+"function.builtin" = { fg = "pink", modifiers = ["italic"] }
+"function.method" = "orange"
+"function.macro" = "sky"
+
+"variable" = { fg = "orange", modifiers = ["italic"] }
+"variable.builtin" = "fg"
+"variable.parameter" = "metal"
+"variable.other.member" = "fg"
+
+"constant" = "sky"
+"constant.builtin" = "sky"
+"constant.character" = "orange"
+"constant.character.escape" = "orange"
+"constant.numeric" = "orange"
+
+"string" = "stone"
+"string.regexp" = "pink"
+"string.special" = "stone"
+
+"comment" = { fg = "comment_fg", modifiers = ["italic"] }
+"comment.unused" = { fg = "comment_fg", modifiers = ["dim"] }
+
+"punctuation" = "fg_inactive"
+"punctuation.delimiter" = "fg_inactive"
+"punctuation.bracket" = "fg_inactive"
+"punctuation.special" = "comment_fg"
+
+"operator" = "fg"
+"attribute" = { fg = "metal", modifiers = ["italic"] }
+"property" = "indigo"
+"tag" = "indigo"
+"tag.builtin" = "indigo"
+"constructor" = "indigo"
+"namespace" = "indigo"
+"special" = "indigo"
+"label" = "indigo"
+
+# --- MARKUP ---
+"markup.heading" = { fg = "indigo", modifiers = ["bold"] }
+"markup.heading.marker" = "comment_fg"
+"markup.list" = "sky"
+"markup.bold" = { fg = "metal", modifiers = ["bold"] }
+"markup.italic" = { fg = "metal", modifiers = ["italic"] }
+"markup.link.url" = { fg = "stone", modifiers = ["underlined"] }
+"markup.link.text" = "sky"
+"markup.quote" = { fg = "stone", modifiers = ["italic"] }
+"markup.raw" = "orange"
+
+# --- DIAGNÓSTICOS E ALERTAS ---
+"warning" = "stone"
+"error" = "pink"
+"info" = "indigo"
+"hint" = "fg_inactive"
+
+"diagnostic.hint" = { underline = { color = "fg_inactive", style = "curl" } }
+"diagnostic.info" = { underline = { color = "indigo", style = "curl" } }
+"diagnostic.warning" = { underline = { color = "stone", style = "curl" } }
+"diagnostic.error" = { underline = { color = "pink", style = "curl" } }
+
+# --- GIT & DIFF ---
+"diff.plus" = "sky"
+"diff.minus" = "pink"
+"diff.delta" = "orange"
+
+# ==============================================================================
+# PALETA OFICIAL SEQUOIA MOONLIGHT
+# ==============================================================================
+[palette]
+# Backgrounds e Estrutura
+bg               = "#0F1014"
+bg_border        = "#131317"
+
+# Elevado levemente para destacar os popups/menus sobre o fundo do editor
+bg_panel         = "#1B1D25"  # Antes: #111216
+bg_panel_border  = "#242732"  # Borda física sutil para contornar popups
+
+# Foreground e Suporte
+fg               = "#868690"
+fg_inactive      = "#575861"
+comment_fg       = "#43444D"
+
+# ==============================================================================
+# SELEÇÕES MATEMATICAMENTE PLANIFICADAS (Sem Alpha)
+# ==============================================================================
+# selection_raw = #817c9c com 15% (26) -> Mesclado com bg (#0F1014) = #201f29
+selection        = "#201f29"
+
+# cursorline_raw = #817c9c com 8% (14) -> Mesclado com bg (#0F1014) = #18181f
+cursorline       = "#18181f"
+
+# selection_active_raw = #817c9c com 30% (4d) -> Mesclado com bg (#0F1014) = #31303c
+selection_active = "#31303c"
+
+# menu_selected_raw = #817c9c com 15% (26) -> Mesclado com o NOVO bg_panel (#1B1D25) = #2A2B37
+menu_selected    = "#2A2B37"
+
+# Espectro Sequoia Moonlight
+sky              = "#8eb6f5"
+indigo           = "#c58fff"
+pink             = "#f58ee0"
+orange           = "#ffbb88"
+stone            = "#9898a6"
+metal            = "#fdfdfe"

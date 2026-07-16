@@ -1,0 +1,181 @@
+# ==============================================================================
+# SEQUOIA MOONLIGHT LIGHT - Helix Editor
+# Tradução de alta fidelidade para esquemas de cores claros e confortáveis 🪵🌅
+# ==============================================================================
+
+# --- CORES DA INTERFACE (UI) ---
+"ui.background" = { bg = "bg" }
+"ui.background.separator" = { fg = "bg_border" }
+"ui.text" = "fg"
+"ui.text.focus" = { fg = "black", modifiers = ["bold"] }
+"ui.text.inactive" = "fg_inactive"
+
+# Cursores
+"ui.cursor" = { fg = "bg", bg = "orange" }
+"ui.cursor.primary" = { fg = "bg", bg = "orange" }
+"ui.cursor.insert" = { fg = "bg", bg = "indigo" }
+"ui.cursor.select" = { fg = "bg", bg = "sky" }
+"ui.cursor.match" = { fg = "black", bg = "selection_active" }
+
+"ui.gutter" = { bg = "bg" }
+"ui.gutter.selected" = { bg = "bg" }
+
+"ui.linenr" = "comment_fg"
+"ui.linenr.selected" = "fg"
+
+# --- STATUSLINE & BUFFERLINE ---
+"ui.statusline" = { fg = "fg_inactive", bg = "bg" }
+"ui.statusline.inactive" = { fg = "comment_fg", bg = "bg" }
+"ui.statusline.normal" = { fg = "bg", bg = "orange", modifiers = ["bold"] }
+"ui.statusline.insert" = { fg = "bg", bg = "indigo", modifiers = ["bold"] }
+"ui.statusline.select" = { fg = "bg", bg = "sky", modifiers = ["bold"] }
+"ui.statusline.separator" = { fg = "bg" }
+
+"ui.bufferline" = { fg = "fg_inactive", bg = "bg" }
+"ui.bufferline.active" = { fg = "black", bg = "bg_panel", modifiers = ["bold"] }
+
+# --- POPUPS, MENUS E AUTOCOMPLETE ---
+"ui.popup" = { fg = "fg", bg = "bg_panel" }
+"ui.popup.info" = { fg = "indigo", bg = "bg_panel" }
+"ui.window" = { fg = "bg_panel_border" }
+"ui.help" = { fg = "fg", bg = "bg_panel" }
+
+"ui.picker.header" = { fg = "indigo", modifiers = ["bold"] }
+"ui.picker.header.column" = { fg = "fg", bg = "bg_panel" }
+"ui.picker.header.column.active" = { fg = "indigo", bg = "bg_panel", modifiers = ["bold"] }
+
+# Menu de autocompletar
+"ui.menu" = { fg = "fg", bg = "bg_panel" }
+"ui.menu.selected" = { fg = "black", bg = "menu_selected", modifiers = ["bold"] }
+"ui.menu.scroll" = { fg = "fg_inactive", bg = "bg_panel" }
+
+# Seleção de texto
+"ui.selection" = { bg = "selection" }
+"ui.selection.primary" = { bg = "selection" }
+
+"ui.highlight" = { bg = "selection" }
+"ui.highlight.frameline" = { bg = "selection" }
+
+"ui.cursorline.primary" = { bg = "cursorline" }
+"ui.cursorline.secondary" = { bg = "cursorline" }
+
+# --- GUIAS VIRTUAIS ---
+"ui.virtual.ruler" = { bg = "selection_active" }
+"ui.virtual.whitespace" = { fg = "comment_fg" }
+"ui.virtual.indent-guide" = { fg = "selection" }
+"ui.virtual.inlay-hint" = { fg = "fg_inactive", bg = "bg_border" }
+"ui.virtual.jump-label" = { fg = "indigo", modifiers = ["bold"] }
+
+# --- SINTAXE ---
+"keyword" = "sky"
+"keyword.control" = "sky"
+"keyword.control.conditional" = "sky"
+"keyword.control.repeat" = "sky"
+"keyword.control.import" = "sky"
+"keyword.control.return" = "sky"
+"keyword.control.exception" = "sky"
+"keyword.operator" = "sky"
+"keyword.directive" = "fg"
+"keyword.function" = "sky"
+"keyword.storage" = "sky"
+"keyword.storage.type" = "sky"
+"keyword.storage.modifier" = "sky"
+
+"type" = "indigo"
+"type.builtin" = "indigo"
+"type.enum" = "indigo"
+"type.enum.variant" = "orange"
+
+"function" = "fg"
+"function.builtin" = { fg = "pink", modifiers = ["italic"] }
+"function.method" = "indigo"
+"function.macro" = "indigo"
+
+"variable" = { fg = "orange", modifiers = ["italic"] }
+"variable.builtin" = "fg"
+"variable.parameter" = "fg"
+"variable.other.member" = "fg"
+
+"constant" = "sky"
+"constant.builtin" = "sky"
+"constant.character" = "orange"
+"constant.character.escape" = "orange"
+"constant.numeric" = "orange"
+
+"string" = "stone"
+"string.regexp" = "pink"
+"string.special" = "stone"
+
+"comment" = { fg = "comment_fg", modifiers = ["italic"] }
+"comment.unused" = { fg = "comment_fg", modifiers = ["dim"] }
+
+"punctuation" = "fg_inactive"
+"punctuation.delimiter" = "fg_inactive"
+"punctuation.bracket" = "fg_inactive"
+"punctuation.special" = "comment_fg"
+
+"operator" = "fg"
+"attribute" = { fg = "fg", modifiers = ["italic"] }
+"property" = "indigo"
+"tag" = "indigo"
+"tag.builtin" = "indigo"
+"constructor" = "indigo"
+"namespace" = "indigo"
+"special" = "indigo"
+"label" = "indigo"
+
+# --- MARKUP ---
+"markup.heading" = { fg = "indigo", modifiers = ["bold"] }
+"markup.heading.marker" = "comment_fg"
+"markup.list" = "indigo"
+"markup.bold" = { fg = "black", modifiers = ["bold"] }
+"markup.italic" = { fg = "black", modifiers = ["italic"] }
+"markup.link.url" = { fg = "stone", modifiers = ["underlined"] }
+"markup.link.text" = "indigo"
+"markup.quote" = { fg = "stone", modifiers = ["italic"] }
+"markup.raw" = "orange"
+
+# --- DIAGNÓSTICOS E ALERTAS ---
+"warning" = "stone"
+"error" = "pink"
+"info" = "indigo"
+"hint" = "fg_inactive"
+
+"diagnostic.hint" = { underline = { color = "fg_inactive", style = "curl" } }
+"diagnostic.info" = { underline = { color = "indigo", style = "curl" } }
+"diagnostic.warning" = { underline = { color = "stone", style = "curl" } }
+"diagnostic.error" = { underline = { color = "pink", style = "curl" } }
+
+# --- GIT & DIFF ---
+"diff.plus" = "indigo"
+"diff.minus" = "pink"
+"diff.delta" = "orange"
+
+# ==============================================================================
+# PALETA OFICIAL SEQUOIA MOONLIGHT LIGHT
+# ==============================================================================
+[palette]
+# Backgrounds e Estrutura
+bg               = "#EDEEF2"
+bg_border        = "#D4D5DC"
+bg_panel         = "#E2E3E8"
+bg_panel_border  = "#C2C4CD"
+
+# Foreground e Suporte
+fg               = "#282930"
+fg_inactive      = "#42434E"
+comment_fg       = "#565760"
+black            = "#000000"
+
+# Seleções com mesclagem direta do alpha original (#817C9C) sobre o fundo claro
+selection        = "#D0D1D8"
+cursorline       = "#DBDCDF"
+selection_active = "#BFBFCA"
+menu_selected    = "#C6C7D1"
+
+# Espectro de Cores Pastel / Acinzentados (Claro)
+sky              = "#4A85D4"
+indigo           = "#9A5FD9"
+pink             = "#C94DA8"
+orange           = "#D9884A"
+stone            = "#6A6A78"
